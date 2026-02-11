@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Status Drafter Tool</title>
+
+    <!-- Correct Flask Static CSS Link -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Status Drafter Tool</h2>
+
+        <input type="text" id="name" placeholder="Your Name">
+
+        <select id="status_type">
+            <option value="Daily">Daily</option>
+            <option value="Weekly">Weekly</option>
+            <option value="Client">Client</option>
+        </select>
+
+        <textarea id="completed" placeholder="Completed Tasks"></textarea>
+        <textarea id="in_progress" placeholder="In Progress Tasks"></textarea>
+        <textarea id="blockers" placeholder="Blockers"></textarea>
+        <textarea id="notes" placeholder="Additional Notes"></textarea>
+
+        <button onclick="generateStatus()">Generate Status</button>
+
+        <h3>Generated Output:</h3>
+        <pre id="output"></pre>
+    </div>
+
+    <!-- Correct Flask Static JS Link -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
